@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Health & Wellness — Informative Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7fafc; --card:#ffffff; --muted:#6b7280; --accent:#0ea5a4; --radius:14px;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+    .container{max-width:1000px; margin:40px auto; padding:24px}
+    header{display:flex; gap:16px; align-items:center; justify-content:space-between}
+    .brand{display:flex; gap:14px; align-items:center}
+    .logo{width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg,#06b6d4,#06b6d433); display:flex; align-items:center; justify-content:center; font-weight:700; color:white}
+    h1{margin:0; font-size:1.5rem}
+    p.lead{margin:6px 0 0; color:var(--muted)}
+
+    .grid{display:grid; gap:20px; grid-template-columns: 1fr 320px}
+    main{min-height:320px}
+    .card{background:var(--card); border-radius:var(--radius); padding:18px; box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+
+    .section-title{display:flex; align-items:center; justify-content:space-between}
+    .tips{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin-top:12px}
+    .tip{padding:12px; border-radius:10px; background:linear-gradient(180deg,#ffffff,#fbfdff)}
+    ul.resources{padding-left:18px; margin:8px 0}
+
+    .cta{display:flex; gap:10px; margin-top:14px}
+    .btn{display:inline-block; padding:10px 14px; border-radius:10px; text-decoration:none; background:var(--accent); color:white; font-weight:600}
+    .btn.ghost{background:transparent; border:1px solid #e6eef0; color:#0f172a}
+
+    aside .card + .card{margin-top:16px}
+    .small{font-size:0.9rem; color:var(--muted)}
+
+    footer{margin-top:28px; text-align:center; color:var(--muted); font-size:0.9rem}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr} .logo{width:48px;height:48px}}
+
+    pre{background:#0b1220; color:#e6eef0; padding:12px; border-radius:8px; overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HW</div>
+        <div>
+          <h1>Health & Wellness</h1>
+          <p class="lead">A practical guide with quick tips for body and mind</p>
+        </div>
+      </div>
+      <div class="small">Create for Jeremy</div>
+    </header>
+
+    <div class="grid" style="margin-top:18px">
+      <main>
+        <section class="card">
+          <div class="section-title">
+            <div>
+              <h2 style="margin:0">Overview</h2>
+              <p class="small">What holistic health means and why it matters</p>
+            </div>
+            <div class="small">Updated: <strong>Today</strong></div>
+          </div>
+
+          <p style="margin-top:12px; color:var(--muted)">Health and wellness combine the physical, mental, and social aspects of life. This page provides key concepts, daily habits, and resources to improve your quality of life easily.</p>
+
+          <h3 style="margin-top:16px">Key Components</h3>
+          <ul>
+            <li>Physical health: regular exercise, good nutrition, quality sleep.</li>
+            <li>Mental health: stress management, social connections, relaxation.</li>
+            <li>Social well-being: support, belonging, and healthy relationships.</li>
+          </ul>
+
+          <h3 style="margin-top:14px">Simple 7-Day Plan</h3>
+          <ol>
+            <li>Day 1 — Walk 30 minutes + drink 8 glasses of water.</li>
+            <li>Day 2 — Add 15 minutes of stretching + a meal with protein.</li>
+            <li>Day 3 — 5–10 min meditation before bed.</li>
+            <li>Day 4 — 20-minute strength workout (bodyweight).</li>
+            <li>Day 5 — Try a new healthy food.</li>
+            <li>Day 6 — Connect with a friend; light social activity.</li>
+            <li>Day 7 — Reflection: write down 3 things you’re grateful for.</li>
+          </ol>
+
+          <div style="margin-top:12px" class="section-title">
+            <h3 style="margin:0">Quick Tips</h3>
+            <div class="small">Small changes, big impact</div>
+          </div>
+
+          <div class="tips">
+            <div class="tip">Sleep 7–9 hours a night.</div>
+            <div class="tip">Eat light 2–3 hours before bedtime.</div>
+            <div class="tip">Include fiber in every meal.</div>
+            <div class="tip">Stand up every hour if you work sitting.</div>
+            <div class="tip">Try 4-4-8 breathing to calm anxiety.</div>
+            <div class="tip">Make a realistic to-do list.</div>
+          </div>
+
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <div class="section-title">
+            <div>
+              <h3 style="margin:0">Mental Health</h3>
+              <p class="small">Easy strategies for daily life</p>
+            </div>
+            <div class="small">Reading time: 2 min</div>
+          </div>
+
+          <p class="small" style="margin-top:12px">Taking care of your mind doesn’t always require therapy (though it’s an excellent option when needed). Try these practices:</p>
+          <ul>
+            <li>Consistent sleep schedule.</li>
+            <li>Short meditation (5–10 min) or focused breathing.</li>
+            <li>Digital detox 60 minutes before bedtime.</li>
+            <li>Creative activity (drawing, writing, playing music).</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h3 style="margin:0">Practical Nutrition</h3>
+          <p class="small" style="margin-top:10px">Simple ideas for a balanced plate:</p>
+          <ul>
+            <li>Half veggies, quarter protein, quarter complex carbs.</li>
+            <li>Snacks: fruit, plain yogurt, unsalted nuts.</li>
+            <li>Drink water: keeping a visible bottle helps remind you.</li>
+          </ul>
+          <div style="margin-top:10px">
+            <a class="btn" href="#" id="download">Download Quick Guide (PDF)</a>
+            <a class="btn ghost" href="#tips" id="copyTips">Copy Tips</a>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h4 style="margin:0">Resources</h4>
+          <p class="small" style="margin-top:8px">Recommended links and apps</p>
+          <ul class="resources">
+            <li>Meditation apps (search for “guided meditation”).</li>
+            <li>Sleep tracking apps.</li>
+            <li>Meal planners / healthy recipes.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h4 style="margin:0">Contact</h4>
+          <p class="small" style="margin-top:8px">Want to personalize this guide? Contact us:</p>
+          <p style="margin:8px 0 0"><strong>Jeremychiriboga2@gmail.com</strong></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h4 style="margin:0">Quick Checklist</h4>
+          <ul class="small" style="margin-top:8px">
+            <li>Did I sleep well this week?</li>
+            <li>Did I exercise 3 times?</li>
+            <li>Did I eat vegetables today?</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="small">Use Live Server in VS Code to see real-time updates.</div>
+    </footer>
+  </div>
+
+  <script>
+    // Small interaction: copy quick tips
+    document.getElementById('copyTips').addEventListener('click', function(e){
+      e.preventDefault();
+      const tips = Array.from(document.querySelectorAll('.tip')).map(t=>t.textContent.trim()).join('\n- ');
+      navigator.clipboard && navigator.clipboard.writeText('Quick Tips:\n- ' + tips).then(()=>{
+        alert('Tips copied to clipboard!');
+      }).catch(()=>{alert('Manual copy: select and copy the tips.')});
+    });
+
+    // Simulated PDF download (no backend)
+    document.getElementById('download').addEventListener('click', function(e){
+      e.preventDefault();
+      alert('In VS Code you can export this page to PDF from your browser’s print option (Ctrl+P).');
+    });
+  </script>
+</body>
+</html>
+
